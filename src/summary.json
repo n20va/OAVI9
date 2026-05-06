@@ -1,0 +1,104 @@
+{
+  "variant": 11,
+  "sample_rate_hz": 22050,
+  "duration_sec": 121.245215,
+  "noise_only_sec": 0.5,
+  "target_snr_db": 6.0,
+  "filter": {
+    "name": "НЧ-фильтр Баттерворта",
+    "order": 6,
+    "cutoff_hz": 5000.0
+  },
+  "estimated_noise_rms": 0.07184927291706752,
+  "snr_before_db": 6.161176855300981,
+  "snr_after_db": 9.076516316241971,
+  "snr_gain_db": 2.9153394609409897,
+  "delta_t_sec": 0.1,
+  "delta_f_hz": 50.0,
+  "top_moments": [
+    {
+      "rank": 1,
+      "time_sec": 48.1,
+      "f_low_hz": 1150.0,
+      "f_high_hz": 1200.0,
+      "energy": 0.02973424700824743
+    },
+    {
+      "rank": 2,
+      "time_sec": 104.3,
+      "f_low_hz": 1150.0,
+      "f_high_hz": 1200.0,
+      "energy": 0.029296208651470628
+    },
+    {
+      "rank": 3,
+      "time_sec": 105.7,
+      "f_low_hz": 1850.0,
+      "f_high_hz": 1900.0,
+      "energy": 0.029164824271653702
+    },
+    {
+      "rank": 4,
+      "time_sec": 33.4,
+      "f_low_hz": 1550.0,
+      "f_high_hz": 1600.0,
+      "energy": 0.02895450403579479
+    },
+    {
+      "rank": 5,
+      "time_sec": 89.6,
+      "f_low_hz": 1550.0,
+      "f_high_hz": 1600.0,
+      "energy": 0.028749993799748977
+    },
+    {
+      "rank": 6,
+      "time_sec": 49.5,
+      "f_low_hz": 1850.0,
+      "f_high_hz": 1900.0,
+      "energy": 0.02831225110575583
+    },
+    {
+      "rank": 7,
+      "time_sec": 87.6,
+      "f_low_hz": 1550.0,
+      "f_high_hz": 1600.0,
+      "energy": 0.02803603555883867
+    },
+    {
+      "rank": 8,
+      "time_sec": 12.7,
+      "f_low_hz": 1550.0,
+      "f_high_hz": 1600.0,
+      "energy": 0.02775468608338637
+    },
+    {
+      "rank": 9,
+      "time_sec": 31.4,
+      "f_low_hz": 1550.0,
+      "f_high_hz": 1600.0,
+      "energy": 0.027585950753693377
+    },
+    {
+      "rank": 10,
+      "time_sec": 68.9,
+      "f_low_hz": 1550.0,
+      "f_high_hz": 1600.0,
+      "energy": 0.027375807115146554
+    },
+    {
+      "rank": 11,
+      "time_sec": 70.0,
+      "f_low_hz": 1150.0,
+      "f_high_hz": 1200.0,
+      "energy": 0.02720419236894792
+    },
+    {
+      "rank": 12,
+      "time_sec": 13.8,
+      "f_low_hz": 1150.0,
+      "f_high_hz": 1200.0,
+      "energy": 0.026861818091722493
+    }
+  ]
+}
